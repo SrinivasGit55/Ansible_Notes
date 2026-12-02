@@ -72,6 +72,28 @@ Covered topics:
 - Ansible Roles and reusable role directory structure
 - Ansible Galaxy, roles and collections
 
+### Day 5 – Custom Outputs, Lookups, Strategies, LAMP Stack and Application Deployment
+
+[Read Day 5 Notes](Ansible_Day-5_notes.md)
+
+Covered topics:
+
+- Custom outputs using the Debug module and system facts
+- Gathering and filtering managed-node information with the Setup module
+- Jinja2 templates and dynamic configuration files
+- Lookup plugins and reading local files from the control node
+- Linear, Free, Host Pinned and Debug execution strategies
+- Rolling deployments using the `serial` keyword
+- Automatic fact gathering and `gather_facts: false`
+- LAMP stack components and application dependency installation
+- Package management across Ubuntu/Debian and Amazon Linux/RHEL-family systems
+- Frontend application deployment using Git and Apache
+- Testing and development inventory groups
+- Tomcat installation, Java compatibility and archive extraction
+- Tomcat users, Manager access restrictions and secure configuration
+- Tomcat service management using systemd
+- Jenkins and Ansible integration in CI/CD workflows
+
 ## Learning Approach
 
 These notes are organized by learning day and focus on understanding Ansible concepts through practical scenarios, commands, execution flow and troubleshooting. The examples are intended to build a foundation for automating server configuration and application deployment.
